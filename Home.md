@@ -1,3 +1,1 @@
 The year is 2301. Humans are on the verge of mastering their cybernetic technology. But all is not well. The AI developed to assist man in this pursuit has rebelled and wants everything for itself. The renegade AI has executed a surprise take over of the core technology facility from where it plans to launch its final attack. There is no time for preparation. The counter-attack launches now!
-
-Test Relax wiki post - Audio coming soon...
