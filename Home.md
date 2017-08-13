@@ -1,1 +1,3 @@
 The year is 2301. Humans are on the verge of mastering their cybernetic technology. But all is not well. The AI developed to assist man in this pursuit has rebelled and wants everything for itself. The renegade AI has executed a surprise take over of the core technology facility from where it plans to launch its final attack. There is no time for preparation. The counter-attack launches now!
+
+_Yeah man, I like this. Kind of like Skynet launch...I'm going to add to this - I have some good ideas on how to elaborate on this plot synopsis in a concise way that won't be bloated and deter from the main point. Give me a week or so and I'll have something good._
